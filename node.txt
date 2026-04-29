@@ -1,0 +1,10 @@
+node project : npm init -y
+
+
+server 
+express :npm i express
+
+package  : express  backend framework apis
+
+
+node-module: run project
